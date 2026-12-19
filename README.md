@@ -16,6 +16,17 @@ I'm a beginner learning C programming.
 - Fibonacci Series
 - Palindrome Number
 - Armstrong Number
+- palindrome number
+- reverse a number
+- largest of two numbers
+- GCD of two numbers
+- LCM of two numbers
+- bubble sort
+- Sum of digits
+- Count of digits in a Number
+- product of digits in a number
+- strong Number
+- Decimals to binary Conversay
 
 ## My Goals
 - Improve my coding skills.
